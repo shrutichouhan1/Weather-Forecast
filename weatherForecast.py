@@ -9,11 +9,11 @@ WEATHER_CONDITIONS = ["Sunny", "Cloudy", "Rainy", "Stormy", "Snowy"]
 
 # Weather icons for visual appeal
 WEATHER_ICONS = {
-    "Sunny": "S",
-    "Cloudy": "C",
-    "Rainy": "R",
-    "Stormy": "St",
-    "Snowy": "Sn"
+    "SUNNY": "S",
+    "CLOUDY": "C",
+    "RAINY": "R",
+    "STORMY": "St",
+    "SNOWY": "Sn"
 }
 
 # Color schemes
